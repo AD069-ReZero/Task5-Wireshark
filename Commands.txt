@@ -1,0 +1,72 @@
+# Task 5 - Wireshark Network Traffic Capture
+# Performed on: Kali Linux
+
+==================================================
+1️⃣ Commands Used to Generate Network Traffic
+==================================================
+
+# 1. Ping Google's DNS server (8.8.8.8)
+ping 8.8.8.8
+
+# Purpose:
+# Generates ICMP Echo Request and Echo Reply packets to an external IP.
+# Useful for observing ICMP traffic and checking internet connectivity.
+
+--------------------------------------------------
+
+# 2. Ping a Domain Name (google.com)
+ping google.com
+
+# Purpose:
+# This generates DNS query packets (to resolve 'google.com' to an IP)
+# and ICMP packets (for ping requests to that resolved IP address).
+# Helps identify DNS and ICMP protocols in Wireshark.
+
+--------------------------------------------------
+
+# 3. Ping Local Gateway / Router
+ping 192.168.0.1
+
+# Purpose:
+# Generates local ICMP traffic within the LAN.
+# Useful for analyzing local network communication in Wireshark.
+
+==================================================
+2️⃣ Additional Commands Used for Network Information
+==================================================
+
+# Display current network interface details
+ip addr show
+# or
+ifconfig
+
+# Show active network connections and listening ports
+netstat -an
+
+# Show routing table and gateway info
+route -n
+
+==================================================
+3️⃣ Wireshark Filters Used for Analysis
+==================================================
+
+# Display only ICMP (ping) traffic
+icmp
+
+# Display only DNS queries and responses
+dns
+
+# Display only HTTP web traffic
+http
+
+# Display all TCP packets
+tcp
+
+# Display all UDP packets
+udp
+
+==================================================
+4️⃣ File Saved As
+==================================================
+File Name: task5_capture.pcap
+Description: Captured packets including ICMP, DNS, and HTTP traffic.
